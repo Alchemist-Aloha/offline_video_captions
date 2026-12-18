@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:crypto/crypto.dart';
 
-import 'caption_options.dart';
+import '../caption_options.dart';
 
 /// A resolved, revision-pinned model snapshot, independent of the live catalog.
 class LocalCaptionModel {
@@ -473,6 +473,7 @@ class LocalCaptionModel {
   ];
 }
 
+/// A pinned file's relative name, expected size, checksum and optional URL.
 class CaptionModelFile {
   const CaptionModelFile(
     this.name,

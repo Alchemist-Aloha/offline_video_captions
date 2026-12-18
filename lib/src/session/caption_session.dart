@@ -1,10 +1,12 @@
 import 'dart:async';
 
 import 'caption_cue.dart';
-import 'caption_options.dart';
+import '../caption_options.dart';
 
+/// Whether a player can display the current caption or must indicate a delay or failure.
 enum CaptionStatus { preparing, ready, failed, translationUnavailable }
 
+/// The current display text and its language, or a status with no text.
 class CaptionFrame {
   const CaptionFrame(
     this.status, [

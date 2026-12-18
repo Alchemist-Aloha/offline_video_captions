@@ -18,7 +18,8 @@ class CaptionOptions {
   final double speechThreshold;
   final bool bilingual;
 
-  /// Whether the transcription dialog should also enable translation.
+  /// Saved translation preference. A worker translates only when given a
+  /// translator factory, so hosts can request transcription independently.
   final bool translate;
 
   /// Whether speech recognition may use the platform accelerator; see
@@ -147,7 +148,7 @@ String captionResultLanguage(String detected, String source) {
   return captionLanguageCodes.contains(language) ? language : 'und';
 }
 
-// Whisper's multilingual vocabulary, not the app's interface-language list.
+/// Speech language codes supported by the multilingual Whisper vocabulary.
 const captionLanguageCodes = [
   'af',
   'am',
@@ -250,6 +251,8 @@ const captionLanguageCodes = [
   'zh',
   'yue',
 ];
+
+/// Allowed output languages, including Traditional Chinese as a separate target.
 const captionOutputLanguages = [...captionLanguageCodes, 'zh-Hant'];
 
 /// Normalizes ALL-CAPS Latin ASR output (such as English Zipformer) to sentence

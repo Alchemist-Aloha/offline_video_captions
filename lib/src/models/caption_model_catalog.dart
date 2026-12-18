@@ -4,7 +4,7 @@ import 'dart:convert';
 import 'package:crypto/crypto.dart';
 import 'package:dio/dio.dart';
 
-import 'caption_options.dart';
+import '../caption_options.dart';
 import 'local_caption_model.dart';
 
 /// Lightweight live Hub entry. We inspect and pin files only after selection.
@@ -105,7 +105,7 @@ class CaptionHubModel {
   }
 }
 
-/// Public model metadata only: never uses Stash authentication or sends media/text.
+/// Public model metadata only. Supply a client without playback credentials.
 class CaptionModelCatalog {
   CaptionModelCatalog(this.dio);
   final Dio dio;
