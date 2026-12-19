@@ -1,8 +1,8 @@
 name: offline_video_captions
 description: Playback-aware offline caption scheduling, recognition, translation and model management.
-version: 0.1.0
-repository: https://github.com/Alchemist-Aloha/StashFlow/tree/dev/packages/offline_video_captions
-issue_tracker: https://github.com/Alchemist-Aloha/StashFlow/issues
+version: 0.2.0
+repository: https://github.com/Alchemist-Aloha/offline_video_captions
+issue_tracker: https://github.com/Alchemist-Aloha/offline_video_captions/issues
 topics:
   - subtitles
   - speech-recognition
